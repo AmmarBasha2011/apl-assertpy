@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة assertpy للغة APL
 
 تأكيدات اختبار سلسة. كلمات عربية للغة APL تلف حزمة Python الحقيقية `assertpy`.
